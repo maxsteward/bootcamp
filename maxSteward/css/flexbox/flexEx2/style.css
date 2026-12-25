@@ -1,0 +1,14 @@
+
+.container {
+    /* enables the flex */
+    display:flex;
+    justify-content: space-evenly;
+}
+
+.childBox {
+background-color: lightblue;
+height: 100px;
+width: 100px;
+text-align: center;
+align-content: center;
+}

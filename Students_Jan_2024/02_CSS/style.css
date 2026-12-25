@@ -1,0 +1,19 @@
+body {
+    /* add a reset */
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    display: flex;
+    background-color: darkblue;
+    flex-direction: row;
+  }
+  
+  .container > div {
+    color: #222;
+    background-color: skyblue;
+    margin: 20px 10px;
+    padding: 10px;
+    text-align: center;
+  }

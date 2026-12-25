@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+out/
+coverage/
+.cache
+.parcel-cache
+.DS_Store
+.env
+.env.*.local

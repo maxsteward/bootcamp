@@ -1,0 +1,21 @@
+.mycol{
+    background-color: violet;
+    height: 90px;
+    border: 1px solid black;
+}
+
+.mycol:nth-child(2n) {
+    background-color: yellow;
+
+}
+
+
+.teal {
+    height: 60px;
+    background-color: teal;
+}
+
+.purple {
+    height: 60px;
+    background-color: purple;
+}

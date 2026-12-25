@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: blue;
+    font-size:3em;
+    padding:1em;
+    text-align: center;
+
+
+}
+
+p {
+    color: pink;
+    font-size:3em;
+    padding:1em;
+    text-align: center;
+}
+
+div {
+    font-size:3em;
+    padding:1em;
+    text-align: center;
+    background-color: lightblue;
+}
+
+.dclass {
+    border: solid; 5px;
+    color: green;
+}
+
+.second {
+    border: solid; 5px;
+    margin: 10%;
+    color: red;
+}

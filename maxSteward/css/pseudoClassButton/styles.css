@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  /* changing background color to blue */
+  background-color: #5c6bc0;
+  /* font is white */
+  color: white;
+  /* changing case */
+  text-transform: uppercase;
+  /* remove border styling */
+  border: none;
+  border-radius: 20px;
+  /* adjust font size */
+  font-size: 20px;
+  /* change from inline to block element */
+  display: block;
+  /* apply automatic margin */
+  margin: auto;
+  /* change cursor hand to a pointer icon */
+  cursor: pointer;
+  /* give the button a shadow effect */
+  /* horizontal offset, vertical offset, color */
+  box-shadow: 0 6px #303f9f;
+  /* add padding relative to font size */
+  padding: 1em 0.5em;
+  /* change size */
+  width: 20%;
+}
+
+/* add pseudo classes */
+button:hover {
+  background-color: lightgreen;
+  color: black;
+}
+
+button:active {
+  box-shadow: 5px 2px 20px black;
+  scale: 95%;
+}

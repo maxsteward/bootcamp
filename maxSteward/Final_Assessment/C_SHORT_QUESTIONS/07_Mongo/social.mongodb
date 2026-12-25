@@ -1,0 +1,20 @@
+// // set up the schema:
+// const mongoose = require("mongoose");
+
+// const messageSchema = new mongoose.Schema({
+//   username: { type: String, required: true },
+//   title: { type: String, required: true },
+//   content: { type: String, required: true },
+//   timestamp: { type: Date, default: Date.now, required: true },
+// });
+
+// // Insert a new message
+
+// const Message = mongoose.model("Message", messageSchema);
+
+// module.exports = Message;
+
+// const Message = require("./path/to/messageModel");
+
+// // Work in progress
+// // psuedo:

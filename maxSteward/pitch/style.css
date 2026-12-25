@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #007bff;
+}
+
+ul li {
+  margin-bottom: 20px; /* gives a little spacing between lines*/
+  align-items: center;
+  display: flex;
+}
+
+a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  margin-bottom: 20px; /* Spacing below logo */
+}

@@ -1,0 +1,78 @@
+body {
+  font-size: 36px;
+  font-family: Workbench;
+}
+
+ul {
+  /* remove bullets */
+  list-style: none;
+}
+
+li {
+  display: block;
+  float: left;
+}
+
+li a {
+  display: block;
+  width: 300px;
+  height: 70px;
+  background-color: darkgreen;
+  color: white;
+  text-decoration: none;
+  border: black solid 2px;
+  padding: 5px;
+}
+
+li:hover a {
+  background-color: black;
+}
+
+li ul {
+  display: none;
+}
+
+/* display dropdown on hovering over "about" */
+a:hover + .hidden {
+  display: block;
+}
+
+/* make dropdown vertical */
+/* target descendent of li that's a decendent of a ul (bio) */
+li ul li {
+  display: block;
+  /* we don't want it to float left for the bio and portfolio */
+  float: none;
+}
+
+/* style appearance of bio and portfolio submenu aka dropdown */
+/* target the a's to do this (the links) */
+li:hover ul a {
+  background-color: darkgreen;
+  /* override the parent's height and width to make dropdown boxes smaller */
+  height: 50px;
+  width: 200px;
+}
+
+/* fix issue where bio and portfolio disappear when hovered over */
+a:hover + .hidden, .hidden:hover {
+    display:block;
+}
+/* ^^ when someone hovers over the a that's adjacent to the hidden class */
+
+li:hover ul a:hover {
+    /* when someone hovers over the a tag (bio, portfolio) that is a descendent of a ul (about) that is a descendent of the li  */
+
+background-color: green;
+
+}
+
+#roof {
+  margin-left: 120px;
+  justify-content: flex-start;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+}

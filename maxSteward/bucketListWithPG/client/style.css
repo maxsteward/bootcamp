@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.15),
+      rgba(255, 255, 255, 0.15)
+    ),
+    green url("assets/desktop.jpg") no-repeat fixed center;
+  background-size: cover;
+}
+
+/* cheater way to apply a lower opacity to bg image within body element (add to 'background' above */
+/* linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.45)),  */
+
+h1 {
+  font-family: "Sofia";
+  background-color: #f58686b3;
+  color: black;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  font-size: 36px;
+  font-weight: normal;
+  text-shadow: 2px 2px 1px cya, 0 0 2px black;
+  text-align: center;
+}
+
+ul {
+  font-family: "Roboto" 400;
+  font-weight: bold;
+  font-style: italic;
+  padding: 10px;
+  margin: 20px;
+}
+
+#container {
+  width: 400px;
+  margin: 10vh auto;
+  border: 2px solid black;
+  box-shadow: 3px 3px 10px black;
+  background-color: #86e8f5bb;
+}
+
+.completed {
+  color: red;
+  text-decoration: line-through;
+}
+
+header {
+  font-family: "Sofia";
+}
+
+li {
+  line-height: 40px;
+  padding-left: 10px;
+  list-style: none;
+}
+
+input {
+  background-color: #f7f7f785;
+  width: 100%;
+  padding: 13px 13px 13px 20px;
+  color: #2980b9;
+  font-size: 18px;
+}
+
+input:focus {
+  background-color: white;
+  border: 3px solid cyan;
+  outline: none;
+}
+
+span {
+  background-color: darkred;
+  color: white;
+  height: 40px;
+  margin: 0 0 0 20px;
+  opacity: 0;
+  padding: 3px 15px;
+  float: right;
+  transform: 0.3s linear;
+}
+
+li:hover span {
+  opacity: 1;
+}

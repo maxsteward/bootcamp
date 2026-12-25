@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summer Camp Registration</title>
+</head>
+<body>
+<main>
+    <header>
+        <h1>Summer Camp Registration</h1>
+    </header>
+    <main>
+        <form action="/submitRegistration" method="post">
+            <section>
+                <label for="fname">First Name:</label>
+                <input type="text" id="fname" name="firstName" required>
+                
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" name="lastName" required>
+            </section>
+            <br>
+            <section>
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email" required>
+                
+                <label for="password">Password:</label>
+                <input type="text" id="password" name="password" required>
+            </section>
+            <section>
+                <p>Select a month:</p>
+                <div>
+                <input type="radio" name="month" id="june" value="june">
+                <label for="june">June</label>
+            </div>
+            <div>
+                <input type="radio" name="month" id="july" value="july">
+                <label for="july">July</label>
+            </div>
+            <div>
+                <input type="radio" name="month" id="august" value="august" checked>
+                <label for="august">August</label>
+            </div>
+            </section>
+            <br>
+            <section>
+                <label for="age">Select Age Group:</label>
+                <select name="age" id="age">
+                    <option value="kids">Under 18</option>
+                    <option value="youngAdult">18-30</option>
+                    <option value="adult">30-50</option>
+                    <option value="senior">50+</option>
+                </select>
+            </section>
+            <br>
+            <section>
+                <button type="submit">Register Now</button>
+            </section>
+        </form>
+
+    </main>
+    <br>
+    <footer>Copyright Maxwell Steward 2024</footer>
+</body>
+</html>

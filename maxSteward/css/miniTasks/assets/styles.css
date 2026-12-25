@@ -1,0 +1,19 @@
+{
+    margin: 0;
+    padding: 0;
+
+}
+
+
+#mouse {
+    color: yellow;
+    background-color: lightblue;
+    border: blue dashed 5px;
+    width: 50%;
+}
+
+#bird {
+    color: lightgreen;
+    border: green ridge 5px;
+    width:200px
+}

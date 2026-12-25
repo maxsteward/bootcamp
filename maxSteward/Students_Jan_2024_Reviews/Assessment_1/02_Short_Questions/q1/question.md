@@ -1,0 +1,11 @@
+## Question
+
+Write a function that takes an array of numbers, and returns the sum of all of the positive ones.
+
+Example [1,-2, 3, 5] => 1 + 3 + 5 = 9
+
+Example [-1,-2,-5] => 0
+
+
+Note: if there is nothing to sum, the sum is default to 0.
+Note: remember to explain your code with comments.

@@ -1,0 +1,28 @@
+body {
+  background: #252525;
+  color: #efefef;
+}
+
+h1, h2, h3, h4 {
+  text-align: center;
+
+}
+
+
+.recipeApp {
+  display: flex;
+  justify-content: center;
+}
+
+.recipe-card {
+  border: solid 1px #fefefe;
+  padding: 10px;
+  box-shadow: 1px 1px 5px #fefefe; display: flex;
+  flex-direction: column;
+  width: 400px; margin: 10px;
+  }
+
+  img {
+  width: 40%;
+  margin: 0 auto;
+  }

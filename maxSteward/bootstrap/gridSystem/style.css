@@ -1,0 +1,15 @@
+.myCol {
+    background-color: violet;
+    height: 90px;
+    border: 1px solid black;
+}
+
+/* alternate between violet and yellow with the 'n' character added to the typical nth of type element */
+
+.myCol:nth-child(2n) {
+    background-color: yellow;
+}
+
+.col {
+    border: 1px solid black;
+}

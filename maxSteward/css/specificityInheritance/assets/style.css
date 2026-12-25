@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+h1 {
+  font-size: 25;
+}
+p {
+  /* increase font size to 36px */
+  font-size: 36px;
+  /* Bolding font */
+  font-weight: bold;
+}
+
+p.changeFont {
+  color: darkblue;
+}
+
+#h2one {
+  font-weight: bold;
+  font-size: 36px;
+  background-color: green;
+  width: 33%;
+}
+
+#h2two {
+  font-weight: bold;
+  font-size: 36px;
+  background-color: yellow;
+  margin:auto;
+  text-align: center;
+}
+
+#h2three {
+  font-weight: bold;
+  font-size: 36px;
+  background-color: red;
+  text-align:right;
+  
+}

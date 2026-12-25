@@ -1,0 +1,28 @@
+.responsive-container {
+  display: flex;
+  border: 2px red solid;
+  flex-direction: column;
+}
+
+/* make sure a horizontal menu stacks vertically responsively */
+@media (min-width: 750px) {
+  .responsive-container {
+    flex-direction: row;
+  }
+}
+
+#childBox1 {
+  background-color: green;
+  height: 100px;
+  flex: 1;
+  text-align: center;
+  line-height: 100px;
+}
+
+#childBox2 {
+  background-color: red;
+  height: 100px;
+  flex: 1;
+  text-align: center;
+  line-height: 100px;
+}

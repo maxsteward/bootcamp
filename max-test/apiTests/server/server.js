@@ -1,0 +1,99 @@
+// import the libraries
+const express = require("express");
+const cors = require("cors");
+// create the express app object
+const app = express();
+// create PORT
+const PORT = process.env.PORT || 3000;
+
+// create middleware that allows us to read the body
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+// allow any browser to access our API
+app.use(cors());
+
+// our data
+let bucketListArray = [
+  { id: 1, description: "Backpack New Zealand", isComplete: false },
+  { id: 2, description: "Train ride", isComplete: false },
+  { id: 3, description: "Visit Canada", isComplete: false },
+];
+
+// root route
+app.get("/", function (req, res) {
+  res.send("You have reached the BucketList API running on port " + PORT);
+});
+
+// READ
+app.get("/bucket", function (req, res) {
+  res.json(bucketListArray);
+});
+
+// CREATE
+app.post("/bucket", function (req, res) {
+  console.log("The data coming to the server is ", req.body);
+
+  // STEPS:
+  // 0. Check for valid input
+  if (!req.body.description || typeof req.body.description !== "string") {
+    res.status(400).json({
+      error: "Need a valid description as a string!!",
+    });
+  }
+  // 1. get the body
+  // Q. What data would you send to this route?
+  let newItem = {
+    id: Date.now(),
+    description: req.body.description,
+    isComplete: false,
+  };
+  // 2. attach newItem to the array
+  bucketListArray.push(newItem);
+
+  // 3. send the array back to the client
+  res.status(201).json(newItem);
+});
+
+// UPDATE
+app.put("/bucket/:id", function (req, res) {
+  // 1. find the id
+  console.log(typeof req.params.id);
+  let newId = req.params.id - 0;
+
+  // 2. find the object
+  let foundItem = bucketListArray.find(function (itemObj) {
+    return itemObj.id === newId;
+  });
+
+  // Happy Case
+  if (foundItem) {
+    // 3. change isComplete
+    foundItem.isComplete = !foundItem.isComplete;
+    // 4. send the item back
+    res.json(foundItem);
+  } else {
+    res.status(404).json({ error: "Failure to Delete Item, ID was not Found" });
+  }
+});
+
+// DELETE
+app.delete("/bucket/:id", (request, response) => {
+  const id = parseInt(request.params.id);
+  const deleteIndex = bucketListArray.findIndex((item) => item.id === id);
+
+  if (deleteIndex !== -1) {
+    const deletedItem = bucketListArray.splice(deleteIndex, 1);
+    response.status(200).json({ message: "item deleted", deletedItem });
+  } else {
+    response
+      .status(404)
+      .json({ error: "Failure to Delete Item, ID was not Found" });
+  }
+});
+
+// Listener
+const server = app.listen(PORT, () =>
+  console.log(`App listening on PORT: ${PORT}`)
+);
+
+module.exports = server; // Export the Express app instance

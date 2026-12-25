@@ -1,0 +1,31 @@
+/* Create a gallery of images. Each image will be 200 width or by 200 height. The gallery should be responsive. At desktop, there should be 3 images per row, at tablet 2 images, and at mobile 1 image. */
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* laptop */
+@media (max-width: 1080px) {
+  .flex-item-right,
+  .flex-item-left {
+    flex: 100%;
+  }
+}
+
+/* tablet */
+@media (max-width: 800px) {
+  .flex-item-right,
+  .flex-item-left {
+    flex: 100%;
+  }
+}
+/* phone */
+@media (max-width: 480px) {
+  .flex-item-right,
+  .flex-item-left {
+    flex: 100%;
+  }
+}

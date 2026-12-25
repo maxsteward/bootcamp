@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css?family=Oswald");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background-color: #eaf0f2;
+}
+
+li {
+  display: block;
+  float: left;
+  font-family: "Oswald";
+}
+
+.header-main-logo {
+  position: absolute;
+}
+
+.header-main-nav ul {
+  position: absolute;
+  list-style: none;
+  margin-left: 240px;
+  font-family: "Oswald";
+  line-height: 4;
+  text-align: center;
+  color: #fff;
+  text-decoration: none;
+}
+
+li a {
+  display: block;
+  width: 160px;
+  height: 70px;
+  background-color: #263238;
+  color: #fff;
+  text-decoration: none;
+}
+
+li ul {
+  display: none;
+}
+
+li:hover a {
+  background: #9ad1e3;
+  color: #000;
+}
+
+ul li a:hover + .hidden,
+.hidden:hover {
+  display: block;
+  position: absolute;
+  right: 66.8%;
+  z-index: 1;
+}
+
+li ul li {
+  float: none;
+  font-family: "Oswald";
+}
+
+li:hover ul a {
+  background-color: #263238;
+  color: white;
+  height: 70px;
+  line-height: 40px;
+}
+
+li:hover ul a:hover {
+  background-color: #263238;
+  color: #333;
+
+}
+
+h1 {
+  position: absolute;
+  font-family: "Oswald";
+  line-height: 3;
+}
+
+#lowernav {
+  font-family: "Oswald";
+  background-color: #263238;
+}
+
+#copyright {
+  font-family: "Oswald";
+  background-color: #263238;
+}
+
+footer {
+  position: absolute;
+  background-color: #263238;
+  color: white;
+  font-size: 18px;
+  padding: 50px 50px 50px 50px;
+  margin-top: 750px;
+  text-align: center;
+  height: 400px;
+  width: 1500px;
+}
+
+h2 {
+  font-family: "Oswald";
+  background-color: #263238;
+  font-size: 30px;
+  color: #eaf0f2;
+}
+
+#copyright {
+  font-size: 16px;
+  color: #eaf0f2;
+  font-family: "Oswald";
+  background-color: #263238;
+}
+.pic {
+  position: absolute;
+  padding-top: 10px;
+}

@@ -1,0 +1,56 @@
+/* The fancy title */
+h1 {
+  text-align: left;
+}
+
+/* Our search bar form */
+form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+/* Search input */
+input[type="text"] {
+  flex: 85%;
+  height: 50px;
+  font-size: 24px;
+  padding: 10px;
+  background-color: red;
+  color: white;
+}
+
+/* Search button styling */
+button[type="submit"] {
+  flex: 15%;
+  height: 60px;
+  background-color: blue;
+  color: black;
+  font-size: 24px;
+  text-transform: uppercase;
+  margin: 10px;
+}
+
+/* 'Load more' button */
+button.load-more {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+/* Image grid */
+.giphy-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+/* Image container */
+.giphy-grid div {
+  margin: 10px;
+}
+
+/* GIF image styling */
+.giphy-grid img {
+  width: 300px;
+  height: 200px;
+}

@@ -1,0 +1,38 @@
+total 32
+drwxr-xr-x@ 13 maxsteward  staff   416 Jan 27 00:52 .
+drwxr-xr-x   6 maxsteward  staff   192 Jan 24 21:25 ..
+-rw-r--r--@  1 maxsteward  staff  8196 Jan 24 19:18 .DS_Store
+-rw-r--r--   1 maxsteward  staff     0 Jan 26 23:42 commands.md
+-rw-r--r--   1 maxsteward  staff     0 Jan 26 23:53 commands2.md
+-rw-r--r--   1 maxsteward  staff   261 Jan 27 00:51 commands3.md
+drwxr-xr-x   7 maxsteward  staff   224 Jan 24 20:09 cookies
+drwxr-xr-x   5 maxsteward  staff   160 Jan 26 23:54 drinks
+drwxr-xr-x   7 maxsteward  staff   224 Jan 24 19:33 fruit
+drwxr-xr-x   7 maxsteward  staff   224 Jan 24 19:33 fruit2
+-rw-r--r--   1 maxsteward  staff     0 Jan 27 00:54 permissions.txt
+drwxr-xr-x   5 maxsteward  staff   160 Jan 26 23:50 soups
+drwxr-xr-x   2 maxsteward  staff    64 Jan 24 20:02 sugar
+
+
+
+➜  cli git:(main) ✗ touch permissions.txt
+➜  cli git:(main) ✗ ls -al > permissions.txt
+➜  cli git:(main) ✗ nano permissions.txt
+➜  cli git:(main) ✗ chmod u=rw permissions.txt
+➜  cli git:(main) ✗ chmod 600 permissions.txt
+➜  cli git:(main) ✗ ls -al
+total 40
+drwxr-xr-x@ 13 maxsteward  staff   416 Jan 27 00:52 .
+drwxr-xr-x   6 maxsteward  staff   192 Jan 24 21:25 ..
+-rw-r--r--@  1 maxsteward  staff  8196 Jan 24 19:18 .DS_Store
+-rw-r--r--   1 maxsteward  staff     0 Jan 26 23:42 commands.md
+-rw-r--r--   1 maxsteward  staff     0 Jan 26 23:53 commands2.md
+-rw-r--r--   1 maxsteward  staff   261 Jan 27 00:51 commands3.md
+drwxr-xr-x   7 maxsteward  staff   224 Jan 24 20:09 cookies
+drwxr-xr-x   5 maxsteward  staff   160 Jan 26 23:54 drinks
+drwxr-xr-x   7 maxsteward  staff   224 Jan 24 19:33 fruit
+drwxr-xr-x   7 maxsteward  staff   224 Jan 24 19:33 fruit2
+-rw-------   1 maxsteward  staff   794 Jan 27 00:54 permissions.txt
+drwxr-xr-x   5 maxsteward  staff   160 Jan 26 23:50 soups
+drwxr-xr-x   2 maxsteward  staff    64 Jan 24 20:02 sugar
+➜  cli git:(main) ✗ 

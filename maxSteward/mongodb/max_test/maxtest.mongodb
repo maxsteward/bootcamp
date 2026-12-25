@@ -1,0 +1,56 @@
+// Adding sample data to the 'people' collection
+db.people.insertMany([
+  { name: "Jaspreet", age: 10 },
+  { name: "Jaspreet", age: 20 },
+]);
+
+// Viewing all documents in the 'people' collection
+db.people.find(
+  {}, // Find all documents
+  { _id: 0 } // Exclude the _id field
+);
+
+// Sorting documents by age in descending order
+db.people.find().sort({ age: -1 });
+
+// Updating one of the Jaspreet's info
+db.people.updateOne(
+  { name: "Jaspreet" }, // Find a Jaspreet
+  { $set: { occupation: "Instructor" } } // Set the occupation to 'Instructor'
+);
+
+// Viewing all documents again to see the changes
+db.people.find();
+
+// Switch to our database
+use("myDatabase");
+
+/* Create */
+// Ex: Add some sample data to the 'people' collection
+db.people.insertMany([
+  { name: "Jaspreet", age: 10 },
+  { name: "Jaspreet", age: 20 },
+]);
+
+/* Read */
+// Ex: Find everyone in the 'people' collection, but hide the '_id' field
+db.people.find({}, { _id: 0 });
+
+/* Update */
+// Ex: Change  age of the Jaspreet who's 10 to 15 and add an occupation
+db.people.updateOne(
+  { name: "Jaspreet", age: 10 }, // Find Jaspreet who's 10
+  { $set: { age: 15, occupation: "Student" } } // Update age and add occupation
+);
+
+/* Read */
+// Check out all the people again to see the update
+db.people.find();
+
+/* Delete */
+// Ex: Remove the Jaspreet who's 20
+db.people.deleteOne({ name: "Jaspreet", age: 20 });
+
+/* Read */
+// Ex: Look at all the people to see the final list
+db.people.find();
